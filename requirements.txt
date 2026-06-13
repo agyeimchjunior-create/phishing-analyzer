@@ -1,0 +1,2 @@
+customtkinter
+reportlab  # optional, required only for PDF export
